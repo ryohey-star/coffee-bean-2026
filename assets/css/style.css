@@ -1,0 +1,594 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 
+   font-family: "Oswald", sans-serif;
+   font-family: "Raleway", sans-serif;
+ */
+
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   border: none;
+   outline: none;
+}
+
+/* Global Properties */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+   font-family: "Oswald", sans-serif;
+
+}
+
+p {
+   font-family: "Raleway", sans-serif;
+}
+
+.wrapper {
+   width: 100%;
+   margin: auto;
+}
+
+/* (1) Header Area */
+.nav {
+   /* border: 4px solid red; */
+   width: 85%;
+   margin: 1em auto;
+   overflow: auto;
+}
+
+.nav h1 {
+   /* border: 1px solid green; */
+   width: 50%;
+   float: left;
+}
+
+.nav h1 a {
+   font-family: "Oswald", sans-serif;
+   color: #96746b;
+   text-decoration: none;
+}
+
+.nav ul {
+   /* border: 1px solid blue; */
+   width: 50%;
+   float: right;
+   text-align: right;
+   padding-top: 1em;
+}
+
+.nav ul li {
+   display: inline-block;
+   margin-left: 1em;
+}
+
+.nav ul li a {
+   font-family: "Raleway", sans-serif;
+   font-weight: 700;
+   color: #313a25;
+   text-decoration: none;
+}
+
+/* (2)Banner Area */
+.banner {
+   /* border: 4px solid red; */
+   width: 100%;
+   height: 670px;
+   background-image: url(../images/coffe-images/banner-bg.jpg);
+   background-size: cover;
+   background-position: center center;
+   background-repeat: no-repeat;
+   position: relative;
+}
+
+.banner-text {
+   /* border: 2px solid yellow; */
+   position: absolute;
+   left: 7.5%;
+   top: 35%;
+}
+
+.banner h2 {
+   color: #c7a17a;
+   font-size: 4em;
+   text-transform: uppercase;
+}
+
+.banner h2 span {
+   color: #96746b;
+}
+
+.banner-text p {
+   color: #ffffff;
+}
+
+.banner-text a {
+   background-color: #313a26;
+   padding: 1em;
+   display: inline-block;
+   margin-top: 1em;
+   color: #ffffff;
+   font-family: "Raleway", sans-serif;
+   text-decoration: none;
+   font-weight: 700;
+
+}
+
+/* (3) Ads1 Area */
+.ads {
+   /* border: solid red; */
+   width: 85%;
+   margin: 4em auto;
+   overflow: auto;
+}
+
+.ads-items {
+   /* border: 2px solid blue; */
+   width: 48.5%;
+   height: 350px;
+   float: left;
+   position: relative;
+}
+
+.ads-item1 {
+   margin-right: 3%;
+   background: url(../images/coffe-images/ads-img1.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-item2 {
+   background: url(../images/coffe-images/ads-img2.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-text {
+   /* border: 2px solid yellow; */
+   position: absolute;
+   left: 10%;
+   top: 30%;
+   color: #ffffff;
+}
+
+.ads-text h3 {
+   font-size: 2em;
+   color: #ffffff;
+   text-shadow: 3px 3px 6px #313a26;
+   text-transform: uppercase;
+   line-height: 1.2em;
+}
+
+.ads-text a {
+   font-family: "Raleway", sans-serif;
+   font-weight: 700;
+   color: #ffffff;
+   margin-top: 1em;
+   display:block;
+   text-shadow: 3px 3px 6px #313a26;
+   text-transform: uppercase;
+}
+
+
+
+/* (4) Merchandise Area */
+.merch {
+   /* border: 4px solid red; */
+   width: 85%;
+   margin: 4em auto;
+}
+
+.section-header {
+   /* border: 2px solid green; */
+   text-align: center;
+}
+
+.section-header span {
+   color: #c7a17a;
+   font-style: italic;
+   font-weight: 500;
+   font-family: "Raleway", sans-serif;
+}
+
+.section-header h2 {
+   text-transform: uppercase;
+   color: #313a26;
+}
+
+.section-header hr {
+   background-color: #c7a17a;
+   height: 2px;
+   width: 25%;
+   margin: auto;
+}
+
+
+
+.merch-gallery {
+   /* border: 2px solid blue; */
+   overflow: auto;
+   margin-top: 2em;
+}
+
+.merch-items {
+   /* border: 1px solid green; */
+   width: 24.25%;
+   float: left;
+   margin-right: 1%;
+   margin-bottom: 1%;
+}
+
+.merch-item4,
+.merch-item8 {
+   margin-right: 0;
+}
+
+.merch-items img {
+   width: 100%;
+   height: 370px;
+}
+
+/* (5)Discount Area */
+
+.discount {
+   /* border: 2px solid red; */
+   width: 85%;
+   height: 350px;
+   margin: auto;
+   margin-top: 4em;
+   margin-bottom: 4em;
+   background-image: url(../images/coffe-images/discount-img.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center ;
+
+}
+
+.discount-text {
+   /* border: 2px solid yellow; */
+   width: 50%;
+   margin: auto;
+   text-align: center;
+   color: #ffffff;
+   padding-top: 10%;
+}
+
+.discount-text span {
+   font-family: "Raleway", sans-serif;
+   font-style: italic;
+   text-shadow: 3px 3px 6px #313a26;
+}
+
+.discount-text h2 {
+   font-size: 2em;
+   text-transform: uppercase;
+   text-shadow: 3px 3px 6px #313a26;
+}
+
+.discount a{
+   background-color: rgba(255,255,255,0.5);
+   color:#313a26;
+   padding: 1em;
+   margin-top: 1em;
+   font-weight: bold;
+   text-decoration: none;
+   font-family: "Raleway", sans-serif;
+   display: inline-block;
+}
+
+/* (6) Marchandise sale Area */
+
+
+.merch-sale {
+   /* border: 4px solid red; */
+   width: 85%;
+   margin: 4em auto;
+}
+
+.section-header {
+   /* border: 2px solid green; */
+   text-align: center;
+}
+
+.section-header span {
+   color: #c7a17a;
+   font-style: italic;
+   font-weight: 500;
+   font-family: "Raleway", sans-serif;
+}
+
+.section-header h2 {
+   text-transform: uppercase;
+   color: #313a26;
+}
+
+.section-header hr {
+   background-color: #c7a17a;
+   height: 2px;
+   width: 25%;
+   margin: auto;
+}
+
+.merch-sale-gallery {
+   /* border: 2px solid blue; */
+   overflow: auto;
+   margin-top: 2em;
+}
+
+.merch-sale-items {
+   /* border: 1px solid green; */
+   width: 24.25%;
+   float: left;
+   margin-right: 1%;
+   margin-bottom: 1%;
+}
+
+.merch-sale-items img {
+   width: 100%;
+   height: 370px;
+}
+
+.merch-sale-item4{
+   margin-right: 0;
+}
+
+/* (7) */
+
+.ads {
+   /* border: solid red; */
+   width: 85%;
+   margin: 4em auto;
+   overflow: auto;
+}
+
+.ads-items {
+   /* border: 2px solid blue; */
+   width: 48.5%;
+   height: 350px;
+   float: left;
+   position: relative;
+}
+
+.ads-item3 {
+   margin-right: 3%;
+   background: url(../images/coffe-images/ads-img3.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-item4 {
+   background: url(../images/coffe-images/ads-img4.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-item5 {
+   margin-right: 3%;
+   margin-top: 3%;
+   background: url(../images/coffe-images/ads-img5.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-item6 {
+
+   margin-top: 3%;
+   background: url(../images/coffe-images/ads-img6.jpg) no-repeat center;
+   background-size: cover;
+}
+
+.ads-text {
+   /* border: 2px solid yellow; */
+   position: absolute;
+   left: 10%;
+   top: 30%;
+   color: #ffffff;
+}
+
+.ads-text h3 {
+   font-size: 2em;
+   color: #ffffff;
+   text-shadow: 3px 3px 6px #313a26;
+   text-transform: uppercase;
+   line-height: 1.2em;
+}
+
+.ads-text a {
+   font-family: "Raleway", sans-serif;
+   font-weight: 700;
+   color: #ffffff;
+   margin-top: 1em;
+   display:block;
+   text-shadow: 3px 3px 6px #313a26;
+   text-transform: uppercase;
+}
+
+/* (8) Reservation Area */
+
+
+
+.section-header h2 {
+   text-transform: uppercase;
+   color: #313a26;
+}
+
+.section-header hr {
+   background-color: #c7a17a;
+   height: 2px;
+   width: 25%;
+   margin: auto;
+}
+
+
+.reservation{
+   /* border: 4px solid red; */
+   width: 85%;
+   margin: 4em auto;
+   
+}
+.form{
+   overflow: auto;
+}
+
+.form-group{
+   /* border: 2px solid blue; */
+   width:  49.5%;
+   height: 650px;
+   float: left;
+   margin-top: 2em;
+   background-color: #f2f2f2;
+   padding: 2em;
+   border-radius: 5px;
+   display: block;
+}
+
+.form-group1{
+   margin-right: 1%;
+}
+
+form label,
+form input,
+form select,
+form textarea{
+   font-family: "Raleway", sans-serif;
+   padding: 1em;
+   display: inline-block;
+   width: 100%;
+   margin-bottom: 1em;
+}
+
+form label{
+   text-transform: capitalize;
+   font-weight: 700;
+   margin-bottom: .5em;
+   padding: 0;
+}
+
+.res-time{
+   text-align: center;
+}
+
+.res-time *{
+   width: auto;
+}
+
+form p{
+   text-align: center;
+   font-weight: 700;
+   text-transform: capitalize;
+   margin: 1em;
+}
+
+form h3{
+   text-align: center;
+   text-transform:uppercase;
+}
+
+form .card-img{
+   /* border: 1px solid red; */
+   height: 30px;
+   width: 150px;
+   margin: auto;
+   background: url(../images/coffe-images/reservation-cards.png) no-repeat center;
+   background-size: contain;
+}
+
+
+.res-agreement *{
+   width: auto;
+}
+
+#submit{
+   background-color: #c7a17a;
+   font-weight: 700;
+   text-transform: uppercase;
+}
+
+/* (9) Footer Area */
+.footer{
+   /* border: 2px solid red; */
+   width: 100%;
+   background: url(../images/coffe-images/footer-img.jpg) no-repeat center;
+   background-size: cover;
+   padding: 2em;
+}
+
+.footer-content{
+   /* border: 2px solid blue; */
+   width: 85%;
+   margin: auto;
+   overflow: auto;
+}
+
+.footer h3,
+.footer h4,
+.footer table{
+   color: #ffffff;
+}
+
+.footer-widgets{
+   width: 22.5%;
+   float: left;
+}
+.footer-widgets1{
+   margin-left: 5%;
+}
+.footer h3{
+   color: #ffffff;
+}
+.footer h3.post{
+   margin: 1em;
+   text-align: left;
+   margin-left: 0;
+}
+.footer p{
+   color: #c7a17a;
+}
+.footer-form {
+   /* border: 2px solid red; */
+   display: inline-block;
+   width: 100%;
+}
+.footer-form input{
+   float: left;
+   width: 68%;
+}
+
+.footer-form button{
+   background-color: #c7a17a;
+   color: black;
+   width: 30%;
+   font-weight: 700;
+   height: 43px;
+   margin-left: 2%;
+}
+
+/* (10) Footer 2 */
+
+.footer-social{
+   background-color: #19100f;
+   overflow: auto;
+   padding: .5em 0;
+   color: #ffffff;
+}
+
+.social-widgets{
+   width: 33.33%;
+   float: left;
+   text-align: center;
+}
+   
+.social-widgets h3{
+   text-transform: uppercase;
+}
+
+.social-widgets a{
+   color: #ffffff;
+   text-decoration: none;
+}
+.social-widgets a img{
+   width: 1.5em;
+}
+.social-widgets p{
+   padding: .3em 0;
+}
